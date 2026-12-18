@@ -1,0 +1,31 @@
+property_category,property_type,incidents,afa,fires,afa_pumps,afa_pct_of_calls,afa_per_fire
+Dwelling,House - single occupancy,3784,1161,616,2380,30.7,1.88
+Dwelling,Self contained Sheltered Housing,1425,1158,82,2581,81.3,14.12
+Non Residential,Purpose built office,1274,1044,41,1197,81.9,25.46
+Dwelling,Purpose Built Flats/Maisonettes - 4 to 9 storeys,3823,987,378,2210,25.8,2.61
+Dwelling,Purpose Built Flats/Maisonettes - Up to 3 storeys,2909,806,371,1683,27.7,2.17
+Other Residential,Retirement/Old Persons Home,670,550,21,1199,82.1,26.19
+Non Residential,Single shop,856,542,75,592,63.3,7.23
+Dwelling,Converted Flat/Maisonettes - 3 or more storeys,1128,389,137,810,34.5,2.84
+Non Residential,Infant/Primary school,420,360,8,380,85.7,45.0
+Non Residential,Hospital,401,307,23,543,76.6,13.35
+Non Residential,Secondary school,280,226,11,240,80.7,20.55
+Other Residential,Hostel (e.g. for homeless people),270,222,17,457,82.2,13.06
+Dwelling,Purpose Built Flats/Maisonettes - 10 or more storeys,922,218,70,662,23.6,3.11
+Dwelling,Converted Flat/Maisonette - Up to 2 storeys,915,214,129,439,23.4,1.66
+Other Residential,Nursing/Care Home/Hospice,295,190,26,401,64.4,7.31
+Non Residential,Restaurant/cafe,350,189,73,231,54.0,2.59
+Non Residential,Warehouse,221,184,6,195,83.3,30.67
+Non Residential,College/University,231,184,12,220,79.7,15.33
+Non Residential,Large supermarket,229,183,9,197,79.9,20.33
+Non Residential,Converted office,208,165,11,186,79.3,15.0
+Other Residential,Hotel/motel,219,137,19,174,62.6,7.21
+Non Residential,Medical/health centre,162,132,5,160,81.5,26.4
+Other Residential,Student Hall of Residence,151,124,10,270,82.1,12.4
+Non Residential,Gym,116,97,3,105,83.6,32.33
+Non Residential,Leisure Centre,110,91,5,100,82.7,18.2
+Non Residential,Pub/wine bar/bar,186,85,39,92,45.7,2.18
+Non Residential,Shopping Centre,110,78,7,92,70.9,11.14
+Non Residential,Community centre/Hall,91,69,6,80,75.8,11.5
+Non Residential,Pre School/nursery,77,57,7,70,74.0,8.14
+Non Residential,Library,69,55,1,60,79.7,55.0

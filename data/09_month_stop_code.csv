@@ -1,0 +1,33 @@
+month,stop_code_description,incidents,per_day
+2017-01-01,AFA,3225,104.03
+2017-01-01,Special Service,2606,84.06
+2017-01-01,False alarm - Good intent,973,31.39
+2017-01-01,Primary Fire,904,29.16
+2017-01-01,Secondary Fire,410,13.23
+2017-01-01,False alarm - Malicious,101,3.26
+2017-01-01,Chimney Fire,8,0.26
+2017-01-01,Flood call attended - Batch mobilised,3,0.1
+2017-02-01,AFA,2847,101.68
+2017-02-01,Special Service,2476,88.43
+2017-02-01,Primary Fire,754,26.93
+2017-02-01,False alarm - Good intent,727,25.96
+2017-02-01,Secondary Fire,411,14.68
+2017-02-01,False alarm - Malicious,107,3.82
+2017-02-01,Chimney Fire,4,0.14
+2017-02-01,Flood call attended - Batch mobilised,2,0.07
+2017-03-01,AFA,2894,93.35
+2017-03-01,Special Service,2478,79.94
+2017-03-01,Primary Fire,880,28.39
+2017-03-01,False alarm - Good intent,853,27.52
+2017-03-01,Secondary Fire,744,24.0
+2017-03-01,False alarm - Malicious,95,3.06
+2017-03-01,Chimney Fire,3,0.1
+2017-04-01,AFA,2845,94.83
+2017-04-01,Special Service,2513,83.77
+2017-04-01,Secondary Fire,1266,42.2
+2017-04-01,Primary Fire,1048,34.93
+2017-04-01,False alarm - Good intent,928,30.93
+2017-04-01,False alarm - Malicious,137,4.57
+2017-04-01,Flood call attended - Batch mobilised,3,0.1
+2017-04-01,Chimney Fire,1,0.03
+2017-04-01,Late Call,1,0.03

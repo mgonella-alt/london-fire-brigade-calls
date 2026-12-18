@@ -1,0 +1,186 @@
+pump,incident_group,bin_start_s,incidents
+first,False Alarm,0,30
+first,False Alarm,30,26
+first,False Alarm,60,58
+first,False Alarm,90,171
+first,False Alarm,120,451
+first,False Alarm,150,844
+first,False Alarm,180,1381
+first,False Alarm,210,1657
+first,False Alarm,240,1892
+first,False Alarm,270,1843
+first,False Alarm,300,1684
+first,False Alarm,330,1403
+first,False Alarm,360,1075
+first,False Alarm,390,804
+first,False Alarm,420,574
+first,False Alarm,450,435
+first,False Alarm,480,258
+first,False Alarm,510,230
+first,False Alarm,540,164
+first,False Alarm,570,142
+first,False Alarm,600,79
+first,False Alarm,630,66
+first,False Alarm,660,56
+first,False Alarm,690,39
+first,False Alarm,720,33
+first,False Alarm,750,29
+first,False Alarm,780,19
+first,False Alarm,810,17
+first,False Alarm,840,11
+first,False Alarm,870,9
+first,False Alarm,900,68
+first,Fire,0,36
+first,Fire,30,14
+first,Fire,60,14
+first,Fire,90,55
+first,Fire,120,129
+first,Fire,150,317
+first,Fire,180,454
+first,Fire,210,594
+first,Fire,240,724
+first,Fire,270,731
+first,Fire,300,677
+first,Fire,330,546
+first,Fire,360,459
+first,Fire,390,384
+first,Fire,420,296
+first,Fire,450,221
+first,Fire,480,152
+first,Fire,510,112
+first,Fire,540,89
+first,Fire,570,70
+first,Fire,600,49
+first,Fire,630,37
+first,Fire,660,26
+first,Fire,690,22
+first,Fire,720,22
+first,Fire,750,16
+first,Fire,780,13
+first,Fire,810,14
+first,Fire,840,12
+first,Fire,870,3
+first,Fire,900,36
+first,Special Service,0,187
+first,Special Service,30,62
+first,Special Service,60,39
+first,Special Service,90,86
+first,Special Service,120,224
+first,Special Service,150,319
+first,Special Service,180,540
+first,Special Service,210,714
+first,Special Service,240,841
+first,Special Service,270,924
+first,Special Service,300,892
+first,Special Service,330,825
+first,Special Service,360,637
+first,Special Service,390,516
+first,Special Service,420,418
+first,Special Service,450,275
+first,Special Service,480,237
+first,Special Service,510,167
+first,Special Service,540,122
+first,Special Service,570,100
+first,Special Service,600,70
+first,Special Service,630,66
+first,Special Service,660,45
+first,Special Service,690,42
+first,Special Service,720,27
+first,Special Service,750,37
+first,Special Service,780,20
+first,Special Service,810,21
+first,Special Service,840,20
+first,Special Service,870,20
+first,Special Service,900,63
+second,False Alarm,0,4
+second,False Alarm,30,2
+second,False Alarm,60,2
+second,False Alarm,90,12
+second,False Alarm,120,58
+second,False Alarm,150,110
+second,False Alarm,180,239
+second,False Alarm,210,370
+second,False Alarm,240,580
+second,False Alarm,270,705
+second,False Alarm,300,827
+second,False Alarm,330,892
+second,False Alarm,360,782
+second,False Alarm,390,736
+second,False Alarm,420,622
+second,False Alarm,450,464
+second,False Alarm,480,373
+second,False Alarm,510,277
+second,False Alarm,540,214
+second,False Alarm,570,170
+second,False Alarm,600,131
+second,False Alarm,630,96
+second,False Alarm,660,74
+second,False Alarm,690,61
+second,False Alarm,720,42
+second,False Alarm,750,38
+second,False Alarm,780,32
+second,False Alarm,810,23
+second,False Alarm,840,23
+second,False Alarm,870,20
+second,False Alarm,900,96
+second,Fire,0,2
+second,Fire,30,1
+second,Fire,60,1
+second,Fire,90,6
+second,Fire,120,14
+second,Fire,150,43
+second,Fire,180,63
+second,Fire,210,121
+second,Fire,240,173
+second,Fire,270,230
+second,Fire,300,247
+second,Fire,330,296
+second,Fire,360,267
+second,Fire,390,236
+second,Fire,420,221
+second,Fire,450,175
+second,Fire,480,121
+second,Fire,510,110
+second,Fire,540,71
+second,Fire,570,60
+second,Fire,600,53
+second,Fire,630,40
+second,Fire,660,28
+second,Fire,690,24
+second,Fire,720,15
+second,Fire,750,9
+second,Fire,780,16
+second,Fire,810,10
+second,Fire,840,13
+second,Fire,870,5
+second,Fire,900,46
+second,Special Service,0,4
+second,Special Service,60,1
+second,Special Service,90,5
+second,Special Service,120,7
+second,Special Service,150,15
+second,Special Service,180,32
+second,Special Service,210,46
+second,Special Service,240,79
+second,Special Service,270,88
+second,Special Service,300,99
+second,Special Service,330,101
+second,Special Service,360,106
+second,Special Service,390,100
+second,Special Service,420,89
+second,Special Service,450,50
+second,Special Service,480,57
+second,Special Service,510,45
+second,Special Service,540,35
+second,Special Service,570,33
+second,Special Service,600,31
+second,Special Service,630,19
+second,Special Service,660,15
+second,Special Service,690,18
+second,Special Service,720,21
+second,Special Service,750,6
+second,Special Service,780,13
+second,Special Service,810,13
+second,Special Service,840,6
+second,Special Service,870,5
+second,Special Service,900,35

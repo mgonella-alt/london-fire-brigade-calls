@@ -1,0 +1,50 @@
+incident_group,stop_code_description,property_category,incidents,first_mean_s,pumps_mean,pumps_total,share_of_group_pct
+False Alarm,AFA,Non Residential,5407,311.1,1.16,6249,34.37
+False Alarm,AFA,Dwelling,5030,292.3,2.18,10968,31.97
+False Alarm,False alarm - Good intent,Dwelling,1765,317.7,1.99,3506,11.22
+False Alarm,AFA,Other Residential,1367,285.1,2.05,2805,8.69
+False Alarm,False alarm - Good intent,Non Residential,586,312.0,2.05,1199,3.72
+False Alarm,False alarm - Good intent,Outdoor,518,389.2,1.41,728,3.29
+False Alarm,False alarm - Good intent,Road Vehicle,319,403.6,1.25,400,2.03
+False Alarm,False alarm - Malicious,Dwelling,237,325.9,2.0,473,1.51
+False Alarm,False alarm - Good intent,Outdoor Structure,212,369.8,1.35,284,1.35
+False Alarm,False alarm - Malicious,Non Residential,96,280.5,1.97,189,0.61
+False Alarm,False alarm - Good intent,Other Residential,71,285.6,2.13,151,0.45
+False Alarm,False alarm - Malicious,Outdoor,39,372.1,1.38,54,0.25
+False Alarm,False alarm - Malicious,Outdoor Structure,37,355.1,1.22,45,0.24
+False Alarm,False alarm - Malicious,Other Residential,17,286.1,2.31,37,0.11
+False Alarm,False alarm - Malicious,Road Vehicle,14,478.1,1.21,17,0.09
+False Alarm,False alarm - Good intent,Aircraft,5,349.0,3.4,17,0.03
+False Alarm,AFA,Outdoor Structure,4,335.5,1.5,6,0.03
+False Alarm,False alarm - Good intent,Rail Vehicle,3,276.3,2.0,6,0.02
+False Alarm,False alarm - Good intent,Boat,2,228.5,3.0,6,0.01
+False Alarm,AFA,Outdoor,1,255.0,1.0,1,0.01
+False Alarm,AFA,Rail Vehicle,1,269.0,1.0,1,0.01
+False Alarm,AFA,Boat,1,291.0,1.0,1,0.01
+Fire,Primary Fire,Dwelling,1842,305.2,2.22,4089,28.63
+Fire,Secondary Fire,Outdoor Structure,1472,322.5,1.17,1715,22.88
+Fire,Secondary Fire,Outdoor,1355,360.7,1.24,1683,21.06
+Fire,Primary Fire,Road Vehicle,741,349.0,1.16,856,11.52
+Fire,Primary Fire,Non Residential,717,300.6,2.21,1579,11.14
+Fire,Primary Fire,Outdoor Structure,132,331.2,1.69,223,2.05
+Fire,Primary Fire,Other Residential,113,273.2,2.2,249,1.76
+Fire,Primary Fire,Outdoor,28,482.6,1.29,36,0.44
+Fire,Chimney Fire,Dwelling,13,297.2,1.38,18,0.2
+Fire,Primary Fire,Boat,9,301.7,2.78,25,0.14
+Fire,Primary Fire,Rail Vehicle,4,263.5,2.75,11,0.06
+Fire,Secondary Fire,Road Vehicle,3,360.7,1.33,4,0.05
+Fire,Chimney Fire,Non Residential,3,271.3,2.0,6,0.05
+Fire,Late Call,Dwelling,1,449.0,1.0,1,0.02
+Fire,Secondary Fire,Non Residential,1,240.0,2.0,2,0.02
+Special Service,Special Service,Dwelling,6347,333.9,1.06,6725,62.96
+Special Service,Special Service,Road Vehicle,1700,329.5,1.59,2686,16.86
+Special Service,Special Service,Non Residential,957,298.0,1.15,1092,9.49
+Special Service,Special Service,Outdoor,653,336.6,1.21,761,6.48
+Special Service,Special Service,Other Residential,227,298.2,1.11,252,2.25
+Special Service,Special Service,Outdoor Structure,147,362.6,1.22,175,1.46
+Special Service,Special Service,Aircraft,20,283.9,3.1,62,0.2
+Special Service,Special Service,Boat,12,257.8,2.5,15,0.12
+Special Service,Special Service,Rail Vehicle,10,276.0,2.2,22,0.1
+Special Service,Flood call attended - Batch mobilised,Dwelling,5,,1.0,5,0.05
+Special Service,Flood call attended - Batch mobilised,Non Residential,2,,1.5,3,0.02
+Special Service,Flood call attended - Batch mobilised,Other Residential,1,,1.0,1,0.01
