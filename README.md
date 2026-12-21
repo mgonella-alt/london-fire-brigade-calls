@@ -25,7 +25,8 @@
 
 ## What this means for an operations team
 
-- **Unwanted fire signals are the biggest single lever.** AFAs used about two in five pump attendances. The property-type table (query 07) gives a ready-made target list: sheltered housing, care homes, offices and schools, where alarms far outnumber real fires.
+- **Unwanted fire signals are the biggest single lever.** AFAs used about two in five pump attendances. The property-type table (query 07) gives a ready-made target list: sheltered housing, care homes, offices, schools and hospitals, where alarms far outnumber real fires.
+  - **Sizing it:** those six property types produced 3,645 AFAs and 6,140 pump attendances in four months, against 186 real fires. Halving their false alarms would free about **3,070 pump attendances (26 a day, 6.2% of all pumps sent)** for real emergencies, training and community safety work. Scenario computed in [`analysis/scenario.py`](analysis/scenario.py); it assumes each avoided alarm frees the pumps it actually drew.
 - **Response times are a geography question.** The London-wide average meets the 6-minute target, but the borough and station-ground tables show where it does not (Hillingdon, Bromley, Enfield; Wennington, Ruislip). Those are the areas to look at for cover moves or standby pumps at peak times.
 - **Plan for the evening peak and for weather.** Hourly demand rises 4.5-fold from the small hours to the early-evening peak, and a single storm day nearly doubled the workload.
 
