@@ -10,7 +10,9 @@
 
 ## My approach
 
-I wanted an operations question rather than a crime count, so I asked where the Fire Brigade’s time actually goes. The data is aggregated by ten BigQuery SQL queries, and their totals were checked against each other before anything was built. Claude helped with the code and with publishing. The finding I’d act on is false alarms: automatic alarms take two in five of the pumps sent, and six building types stand out as a target list for prevention work.
+I wanted an operations question rather than a crime count, so I asked where the Fire Brigade’s time actually goes. The data is aggregated by ten BigQuery SQL queries, and their totals were checked against each other before anything was built. The finding I’d act on is false alarms: automatic alarms take two in five of the pumps sent, and six building types stand out as a target list for prevention work.
+
+*Built with AI assistance (Claude). Figures checked against the source data.*
 
 ## At a glance
 
