@@ -8,6 +8,10 @@
 
 ![Dashboard screenshot](images/dashboard.png)
 
+## My approach
+
+I wanted an operations question rather than a crime count, so I asked where the Fire Brigade’s time actually goes. The data is aggregated by ten BigQuery SQL queries, and their totals were checked against each other before anything was built. Claude helped with the code and with publishing. The finding I’d act on is false alarms: automatic alarms take two in five of the pumps sent, and six building types stand out as a target list for prevention work.
+
 ## At a glance
 
 | Incidents, Jan–Apr 2017 | False alarms | Average first-pump attendance | Average second-pump attendance |
